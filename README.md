@@ -2,9 +2,11 @@
 
 用 Muse 制作零台词的 3D 剧情短片。流程来自「象猴一羊」成语故事，默认做竖版 9:16、45–75 秒的单集。剧情由动作、表情和道具变化推进，音效跟着动作走，成语卡留在片尾。
 
-## 从一个镜头开始
+## 装好 Skills 后，开始创作
 
-复制一份 [单集制作模板](templates/episode-production.md) 记录整集，用 [Muse 单镜任务卡](templates/muse-shot.md) 先试最难的一镜。每一步怎么做见下文，完整的参数和验收条件见 [创作 SOP](docs/SOP.md)。
+在装有主 Skill 的聊天里发「用 Muse 动画工坊带我做第一集《画蛇添足》，一次带我完成一步」。已经有选题、剧本、角色图或片段，直接发给助手，从尚未完成的一步接着做。
+
+[打开逐步创作指引](skills/xianghouyiyang-idiom-stories/references/creator-guide.md) · [单集制作模板](templates/episode-production.md) · [Muse 单镜任务卡](templates/muse-shot.md) · [完整创作 SOP](docs/SOP.md)
 
 ## 十步创作流程
 
@@ -75,6 +77,4 @@
 | [象猴一羊成语动画](skills/xianghouyiyang-idiom-stories/SKILL.md) | 写零台词剧本、排爆点与爽点、准备 Muse 分镜和验片 |
 | [角色三视图](skills/character-turnaround-sheet/SKILL.md) | 给原创角色建三视图、定同框比例、检查连续镜头中的角色与道具 |
 
-下载完整仓库并保留目录结构，把相应的 `SKILL.md` 交给协作助手读取。准备自己的原创角色图、场景和音效素材，在 Muse 完成动画生成。公开包提供文档、模板和文字示例。
-
-[公开作品拆解](docs/reference-notes.md)
+安装时保留整个 Skill 文件夹，主 Skill 会带着逐步创作指引一起加载。完整仓库另有制作模板和文字示例。用自己的原创角色、场景和音效素材，在 Muse 完成动画生成。
