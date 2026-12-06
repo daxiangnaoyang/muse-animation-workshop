@@ -6,6 +6,7 @@
 
 - [项目创作 Skill](../skills/xianghouyiyang-idiom-stories/SKILL.md) · [角色三视图 Skill](../skills/character-turnaround-sheet/SKILL.md)
 - [安装后逐步创作指引](../skills/xianghouyiyang-idiom-stories/references/creator-guide.md) · [单集制作与发布包模板](../templates/episode-production.md) · [Muse 单镜任务卡](../templates/muse-shot.md)
+- [「象猴一羊」角色库](../assets/characters/README.md) · [《画蛇添足》v8 样片与封面](../examples/e01-hua-she-tian-zu/README.md)
 
 一集一个编号，用同一张创作卡贯穿十步。按本 SOP 准备分镜和角色参考，在 Muse 中直接生成动画。先确定一条成语因果、一件贯穿的关键道具和一种主要爽点。全程零台词、无旁白、无情节字幕，片尾成语卡是唯一剧情文字。动作、表情和道具变化承担叙事，音效与低位背景音乐服务节奏。按集号归档场景、溶图、封面和成语卡。把剧本、分镜、原始片段、回看和发布包放在同一单集工程。
 
